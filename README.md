@@ -2,7 +2,7 @@
   <sub>PROFILE · DIGONTADAS · LIVE</sub>
   <br /><br />
   <a href="https://digonta-das.vercel.app/" target="_blank">
-    <img src="./assets/living-identity.png" alt="Digonta Das Living Identity" width="92%" />
+    <img src="./assets/living-identity.svg" alt="Digonta Das Animated 3D Living Identity" width="100%" />
   </a>
   <br /><br />
   <strong>Software Engineer · Business Analyst · Dhaka, Bangladesh</strong>

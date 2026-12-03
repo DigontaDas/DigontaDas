@@ -9,6 +9,7 @@ on:
       - main
     paths-ignore:
       - "profile-3d-contrib/**"
+      - "assets/living-identity.svg"
 
 permissions:
   contents: write
@@ -16,20 +17,28 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
+    name: generate-profile-visuals
     steps:
       - uses: actions/checkout@v4
+
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: DigontaDas
+
+      - name: Generate Live Animated 3D Living Identity SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: DigontaDas
+        run: python3 scripts/generate_living_identity.py
+
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A .
           if git status | grep -q "Changes to be committed"; then
-            git commit -m "Update 3D contribution city"
+            git commit -m "Auto-update 3D Living Identity and Contribution City"
             git push
           else
             echo "No changes to commit"
