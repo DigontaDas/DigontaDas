@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="175" viewBox="0 0 960 175" fill="none">
+  <style>
+    @keyframes pulseRed {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.3); }
+    }
+    @keyframes barGlow {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    .dhaka-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRed 2.2s ease-in-out infinite;
+    }
+    .accent-line {
+      animation: barGlow 3.2s ease-in-out infinite;
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00dcf0" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00dcf0" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00dcf0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#00dcf0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#060914" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="175" rx="18" fill="#070c1b" stroke="#00dcf0" stroke-opacity="0.22" stroke-width="1.2"/>
+  <rect width="960" height="175" rx="18" fill="url(#topGlow)"/>
+
+  <!-- Primary Big Colorful Role Headline -->
+  <text x="480" y="54" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.4">
+    <tspan fill="#ffffff">Software Engineer</tspan>
+    <tspan fill="#00dcf0">  ·  </tspan>
+    <tspan fill="#38bdf8">Business Analyst</tspan>
+  </text>
+
+  <!-- Location Pill Row -->
+  <g transform="translate(362, 70)">
+    <rect x="0" y="0" width="236" height="28" rx="14" fill="#0c1930" stroke="#00dcf0" stroke-opacity="0.32" stroke-width="1"/>
+    <circle class="dhaka-dot" cx="22" cy="14" r="4.5" fill="#ef4444"/>
+    <text x="128" y="18.5" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="0.6">Dhaka, Bangladesh</text>
+  </g>
+
+  <!-- Glowing Divider -->
+  <rect class="accent-line" x="180" y="112" width="600" height="2" rx="1" fill="url(#accentBar)"/>
+
+  <!-- Crisp Colored Subtitle -->
+  <text x="480" y="138" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1">
+    Building scalable <tspan fill="#00dcf0" font-weight="700">Python &amp; FastAPI</tspan> systems aligned with clear <tspan fill="#ffffff" font-weight="700">business models</tspan>,
+  </text>
+  <text x="480" y="160" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1">
+    plus <tspan fill="#38bdf8" font-weight="700">3D medical vision</tspan> thesis research at <tspan fill="#ffffff" font-weight="700">BRAC University CSE</tspan>.
+  </text>
+</svg>

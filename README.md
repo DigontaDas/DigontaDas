@@ -1,28 +1,28 @@
 <div align="center">
-  <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Late Night Coding Desk" width="82%" />
-  </div>
   <br /><br />
-  <strong>Software Engineer · Business Analyst · Dhaka, Bangladesh</strong>
-  <br />
-  <sub>
-    Building scalable Python &amp; FastAPI systems aligned with clear business models, plus 3D medical vision thesis research at BRAC University CSE.
-  </sub>
+  <img src="./assets/hero-headline.svg" alt="Software Engineer · Business Analyst · Dhaka, Bangladesh" width="96%" />
   <br /><br />
-  <a href="https://github.com/DigontaDas">GitHub</a> ·
-  <a href="https://digonta-das.vercel.app/">Website</a> ·
-  <a href="https://www.linkedin.com/in/digonta-das-836117241/">LinkedIn</a> ·
-  <a href="https://leetcode.com/u/Ur_Gentleman/">LeetCode</a> ·
-  <a href="https://pixel-game-portfolio-nine.vercel.app">Game Portfolio</a>
+  <a href="https://github.com/DigontaDas" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00DCF0" alt="GitHub" />
+  </a>
+  <a href="https://digonta-das.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Website-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://www.linkedin.com/in/digonta-das-836117241/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/Ur_Gentleman/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0D1117" alt="LeetCode" />
+  </a>
+  <a href="https://pixel-game-portfolio-nine.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Game_Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Game Portfolio" />
+  </a>
 </div>
 
 <br />
 
 ---
-
-
-
-<br />
 
 ```python
 digonta = {
@@ -143,7 +143,6 @@ digonta = {
 </table>
 
 <br />
-
 
 ---
 
