@@ -1,6 +1,4 @@
 <div align="center">
-  <br /><br />
-  <br /><br />
   <a href="https://digonta-das.vercel.app/" target="_blank">
     <img src="./assets/living-identity.svg" alt="Digonta Das Animated 3D Living Identity" width="100%" />
   </a>
