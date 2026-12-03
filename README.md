@@ -149,12 +149,6 @@ digonta = {
 
 <br />
 
-<div align="center">
-  <sub>MOST USED</sub>
-  <br /><br />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DigontaDas&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00DCF0&text_color=ffffff" alt="Most Used Languages" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=DigontaDas&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00DCF0&icon_color=00DCF0&text_color=ffffff" alt="GitHub Stats" />
-</div>
 
 ---
 
