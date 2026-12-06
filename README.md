@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Late Night Coding Desk" width="82%" />
   <br /><br />
-  <img src="assets/hero-headline.svg" alt="Software Engineer · Business Analyst · Dhaka, Bangladesh" width="96%" />
+  <img src="assets/hero-headline.svg" alt=" Dhaka, Bangladesh" width="96%" />
   <br /><br />
   <a href="https://github.com/DigontaDas" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00DCF0" alt="GitHub" />
