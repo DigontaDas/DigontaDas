@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0D1B2A,100:1E90FF&height=200&section=header&text=Digonta%20Das&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=CSE%20%40%20BRAC%20University%20%7C%20Medical%20Vision%20Researcher%20%7C%20Software%20Engineer&descAlignY=58&descSize=18&descColor=93C5FD" width="100%" />
+</div>
+
+<div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Late Night Coding Desk" width="82%" />
   <br /><br />
   <a href="https://github.com/DigontaDas" target="_blank">
