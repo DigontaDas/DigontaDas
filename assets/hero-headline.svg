@@ -53,7 +53,7 @@
 
   <!-- Crisp Colored Subtitle -->
   <text x="480" y="138" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1">
-    Building scalable <tspan fill="#00dcf0" font-weight="700">Python &amp; FastAPI</tspan> systems aligned with clear <tspan fill="#ffffff" font-weight="700">business models</tspan>,
+    Building scalable <tspan fill="#00dcf0" font-weight="700">MERN &amp; FastAPI</tspan> systems aligned with clear <tspan fill="#ffffff" font-weight="700">business models</tspan>,
   </text>
   <text x="480" y="160" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1">
     plus <tspan fill="#38bdf8" font-weight="700">3D medical vision</tspan> thesis research at <tspan fill="#ffffff" font-weight="700">BRAC University CSE</tspan>.
