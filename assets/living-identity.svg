@@ -415,7 +415,7 @@
     <line x1="42" y1="338" x2="918" y2="338" stroke="#1e293b" stroke-width="1"/>
 
     <text x="44" y="366" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.2">REPOSITORIES</text>
-    <text x="44" y="398" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700">21</text>
+    <text x="44" y="398" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700">20</text>
     <circle class="pulse-beacon" cx="235" cy="363" r="3.2" fill="#ea580c"/>
 
     <text x="278" y="366" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.2">STARS</text>
@@ -423,13 +423,13 @@
     <circle class="pulse-beacon" cx="468" cy="363" r="3.2" fill="#ea580c"/>
 
     <text x="512" y="366" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.2">CONTRIBUTIONS</text>
-    <text x="512" y="398" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700">551</text>
+    <text x="512" y="398" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700">552</text>
     <circle class="pulse-beacon" cx="722" cy="363" r="3.2" fill="#ea580c"/>
 
     <text x="766" y="366" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.2">FOLLOWERS</text>
     <text x="766" y="398" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700">8</text>
 
-    <text x="918" y="416" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">synced 2026-12-09 UTC</text>
+    <text x="918" y="416" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">synced 2026-12-10 UTC</text>
   </g>
 
   <!-- Crisp outer border -->
